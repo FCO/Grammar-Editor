@@ -1,0 +1,6 @@
+use Test;
+use Grammar::Editor;
+
+ok Grammar::Editor.HOW ~~ Metamodel::ClassHOW, "Grammar::Editor is a class";
+
+done-testing;

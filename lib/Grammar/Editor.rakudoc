@@ -1,0 +1,58 @@
+=begin pod
+
+=head1 NAME
+
+Grammar::Editor - Interactive TUI for experimenting with Raku grammars
+
+=head1 SYNOPSIS
+
+=begin code :lang<raku>
+
+# Run the TUI application
+raku -I. bin/grammar-editor.raku
+
+# Use as a library (module is a placeholder for future API)
+use Grammar::Editor;
+
+=end code
+
+=head1 DESCRIPTION
+
+Grammar::Editor is a terminal-based interactive tool for exploring and debugging
+L<Raku|https://raku.org> grammar rules. It provides a split-panel TUI where you can:
+
+=item Write grammar rules in an editor panel
+=item Type test input to parse against your grammar
+=item See a visual trace of which rules matched and which failed
+=item View the full match tree with captured values
+
+The application uses L<Selkie::UI> for the terminal interface and
+L<Grammar::Extractor> for introspecting rule matching during parsing.
+
+=head1 USAGE
+
+The main entry point is the C<bin/grammar-editor.raku> script. Run it from the
+project root:
+
+=begin code :lang<shell>
+raku -I. bin/grammar-editor.raku
+=end code
+
+The interface has four toggleable panels:
+
+=item2 C<Grammar> — Edit your grammar rules
+=item2 C<Input> — Enter test strings to parse
+=item2 C<Trace> — Step-by-step rule matching trace
+=item2 C<Match> — Full parse tree with matches
+
+=head1 AUTHOR
+
+Fernando Correa de Oliveira <fco@cpan.org>
+
+=head1 COPYRIGHT AND LICENSE
+
+Copyright 2026 Fernando Correa de Oliveira
+
+This library is free software; you can redistribute it and/or modify it under the Artistic License 2.0.
+
+=end pod

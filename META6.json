@@ -1,0 +1,35 @@
+{
+  "auth": "zef:FCO",
+  "authors": [
+    "Fernando Correa de Oliveira"
+  ],
+  "build-depends": [
+  ],
+  "depends": [
+    "Selkie::UI",
+    "Grammar::Extractor"
+  ],
+  "description": "Interactive TUI for experimenting with Raku grammars",
+  "license": "Artistic-2.0",
+  "name": "Grammar::Editor",
+  "perl": "6.d",
+  "provides": {
+    "Grammar::Editor": "lib/Grammar/Editor.rakumod",
+    "Grammar::Editor::Match": "lib/Grammar/Editor/Match.rakumod",
+    "Grammar::Editor::Pane::Error": "lib/Grammar/Editor/Pane/Error.rakumod",
+    "Grammar::Editor::Pane::Grammar": "lib/Grammar/Editor/Pane/Grammar.rakumod",
+    "Grammar::Editor::Pane::Input": "lib/Grammar/Editor/Pane/Input.rakumod",
+    "Grammar::Editor::Pane::Match": "lib/Grammar/Editor/Pane/Match.rakumod",
+    "Grammar::Editor::Pane::Trace": "lib/Grammar/Editor/Pane/Trace.rakumod",
+    "Grammar::Editor::Styles": "lib/Grammar/Editor/Styles.rakumod",
+    "Grammar::Editor::Trace": "lib/Grammar/Editor/Trace.rakumod"
+  },
+  "resources": [
+  ],
+  "source-url": "https://github.com/FCO/Grammar-Editor.git",
+  "tags": [
+  ],
+  "test-depends": [
+  ],
+  "version": "0.0.1"
+}
